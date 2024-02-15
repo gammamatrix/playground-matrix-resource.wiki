@@ -3,14 +3,12 @@
 | env()                                           | type     | config()                                        |
 |-------------------------------------------------|----------|-------------------------------------------------|
 | `PLAYGROUND_MATRIX_RESOURCE_MIDDLEWARE_DEFAULT` | `string` | `playground-matrix-resource.middleware.default` |
-| `PLAYGROUND_MATRIX_RESOURCE_MIDDLEWARE_ADMIN`   | `string` | `playground-matrix-resource.middleware.admin`   |
 | `PLAYGROUND_MATRIX_RESOURCE_MIDDLEWARE_USER`    | `string` | `playground-matrix-resource.middleware.user`    |
-| `PLAYGROUND_MATRIX_RESOURCE_MIDDLEWARE_PUBLIC`  | `string` | `playground-matrix-resource.middleware.public`  |
-| `PLAYGROUND_MATRIX_RESOURCE_POLICY_NAMESPACE`   | `string` | `playground-matrix-resource.policy_namespace`   |
+| `PLAYGROUND_MATRIX_RESOURCE_MIDDLEWARE_GUEST`   | `string` | `playground-matrix-resource.middleware.guest`  |
 
-If you do not want to use the flexible policies available in Playground, you may publish the routes to your base application and customize them and the middleware.
+If you do not want to use the flexible policies available in Playground, you may publish the config and/or routes to your base application and customize them and the middleware.
 
-The default middleware is set in [config/playground-matrix-resource.php](config/playground-matrix-resource.php) (may also be published): `auth:sanctum,web`
+The mapping for models to policies is set in [config/playground-matrix-resource.php](config/playground-matrix-resource.php) (may also be published).
 
 If you wish to use your own policies, copy from [src/Policies](/gammamatrix/playground-matrix-resource/tree/develop/src/Policies).
 
@@ -56,7 +54,7 @@ See the matrix routes: [routes](/gammamatrix/playground-matrix-resource/tree/dev
 
 ## UI
 
-| env()                               | type     | config()                            |
-|-------------------------------------|----------|-------------------------------------|
-| `PLAYGROUND_MATRIX_RESOURCE_LAYOUT` | `string` | `playground-matrix-resource.layout` |
-| `PLAYGROUND_MATRIX_RESOURCE_VIEW`   | `string` | `playground-matrix-resource.view`   |
+| env()                              | type     | config()                           |
+|------------------------------------|----------|------------------------------------|
+| `PLAYGROUND_MATRIX_RESOURCE_BLADE` | `string` | `playground-matrix-resource.blade` |
+- Sets the view namespace for the package. Default: `playground-matrix-resource::`
