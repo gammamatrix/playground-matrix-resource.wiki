@@ -51,6 +51,7 @@ See the matrix routes: [routes](/gammamatrix/playground-matrix-resource/tree/dev
 | `PLAYGROUND_MATRIX_RESOURCE_SITEMAP_GUEST`  | `bool`   | `playground-matrix-resource.sitemap.guest`  |
 | `PLAYGROUND_MATRIX_RESOURCE_SITEMAP_USER`   | `bool`   | `playground-matrix-resource.sitemap.user`   |
 | `PLAYGROUND_MATRIX_RESOURCE_SITEMAP_VIEW`   | `string` | `playground-matrix-resource.sitemap.view`   |
+- The default view for the sitemap is: `playground-matrix-resource::sitemap`
 
 ## UI
 
