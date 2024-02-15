@@ -8,7 +8,7 @@
 
 If you do not want to use the flexible policies available in Playground, you may publish the config and/or routes to your base application and customize them and the middleware.
 
-The mapping for models to policies is set in [config/playground-matrix-resource.php](config/playground-matrix-resource.php) (may also be published).
+The mapping for models to policies is set in [config/playground-matrix-resource.php](/gammamatrix/playground-matrix-resource/tree/develop/config/playground-matrix-resource.php) (may also be published).
 
 If you wish to use your own policies, copy from [src/Policies](/gammamatrix/playground-matrix-resource/tree/develop/src/Policies).
 
