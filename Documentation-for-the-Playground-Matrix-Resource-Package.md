@@ -1,6 +1,4 @@
-## Documentation for the Playground Matrix Resource Package
-
-### API
+## API
 
 Swagger documentation:
 - https://github.com/gammamatrix/playground-matrix-resource/blob/develop/swagger.json
